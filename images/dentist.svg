@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="800" viewBox="0 0 600 800">
+  <rect fill="#F1F5F9" width="600" height="800"/>
+  <circle fill="#E2E8F0" cx="300" cy="280" r="140"/>
+  <rect fill="#D4AF37" x="150" y="450" width="300" height="300" rx="8"/>
+  <text x="300" y="720" text-anchor="middle" fill="#0F172A" font-family="Inter, sans-serif" font-size="20" font-weight="600">Dr. Alexander Bennett</text>
+  <text x="300" y="750" text-anchor="middle" fill="#64748B" font-family="Inter, sans-serif" font-size="14">Lead Dental Surgeon</text>
+</svg>
